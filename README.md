@@ -105,15 +105,15 @@ The repository includes workflows for:
 - CI checks on push and pull request.
 - Manual Windows app builds.
 - Manual release packaging.
-- Manual EventFlow audit runs.
+- Manual Event-Flow.co.uk audit runs.
 
 The workflow action baseline is documented in `docs/WORKFLOW-MAINTENANCE.md`.
 
 ## Example configs
 
-- `examples/eventflow-public.ultra-audit.json` audits public EventFlow pages only.
+- `examples/eventflow-public.ultra-audit.json` audits public Event-Flow.co.uk pages only.
 - `examples/eventflow-full.ultra-audit.json` includes public pages plus auth/reset/verify routes.
-- `examples/eventflow.ultra-audit.json` is the default public EventFlow audit used by `npm run audit:eventflow`.
+- `examples/eventflow.ultra-audit.json` is the default public Event-Flow.co.uk audit used by `npm run audit:eventflow`.
 
 ## Project docs
 
