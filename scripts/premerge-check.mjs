@@ -210,11 +210,11 @@ const fullExample = readJson('examples/eventflow-full.ultra-audit.json');
 const privateRoutes = ['/auth', '/forgot-password', '/reset-password', '/verify'];
 if (publicExample && publicOnlyExample && fullExample) {
   for (const route of privateRoutes) {
-    if (publicExample.pages.includes(route)) fail(`Public EventFlow example should not include ${route}.`);
-    if (publicOnlyExample.pages.includes(route)) fail(`Default EventFlow example should not include ${route}.`);
-    if (!publicExample.exclude.includes(route)) fail(`Public EventFlow example should exclude ${route}.`);
-    if (!publicOnlyExample.exclude.includes(route)) fail(`Default EventFlow example should exclude ${route}.`);
-    if (!fullExample.pages.includes(route)) fail(`Full EventFlow example should include ${route}.`);
+    if (publicExample.pages.includes(route)) fail(`Public Event-Flow.co.uk example should not include ${route}.`);
+    if (publicOnlyExample.pages.includes(route)) fail(`Default Event-Flow.co.uk example should not include ${route}.`);
+    if (!publicExample.exclude.includes(route)) fail(`Public Event-Flow.co.uk example should exclude ${route}.`);
+    if (!publicOnlyExample.exclude.includes(route)) fail(`Default Event-Flow.co.uk example should exclude ${route}.`);
+    if (!fullExample.pages.includes(route)) fail(`Full Event-Flow.co.uk example should include ${route}.`);
   }
 }
 

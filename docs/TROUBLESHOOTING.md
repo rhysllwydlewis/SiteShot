@@ -70,7 +70,7 @@ Some websites are heavily app-driven, crawler-resistant or gated behind authenti
 - use Sitemap if the site publishes a sitemap
 - keep Auto for public sites with normal links and menus
 
-## EventFlow example profiles
+## Event-Flow.co.uk example profiles
 
 Use:
 
